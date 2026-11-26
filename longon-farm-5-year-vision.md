@@ -1,0 +1,1 @@
+$(cat /home/claude/colonel-clucks/longon-farm-5-year-vision.md)
