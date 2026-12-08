@@ -17,7 +17,7 @@ USAGE
      phone_ring.mp3, wind.mp3, suv_tires.mp3, cookfire_crackle.mp3) — these are
      referenced by scene below if present, silently skipped if not.
   4. Run:  python3 assemble.py
-  5. Outputs land in ./output/
+  5. Outputs land in ./animations/
 
 Scene-break crossfades (0.5s) happen at: shot04→05, shot07→08, shot10→11, shot14→15
 (the boundaries between Prologue/War Room/Briefing/Montage/Gate). Every other
@@ -34,7 +34,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 CLIPS_DIR = os.path.join(ROOT, "clips")
 AUDIO_DIR = os.path.join(ROOT, "audio")
 SFX_DIR = os.path.join(AUDIO_DIR, "sfx")
-OUT_DIR = os.path.join(ROOT, "output")
+OUT_DIR = os.path.join(ROOT, "animations")
 WORK_DIR = os.path.join(ROOT, ".work")
 
 NUM_SHOTS = 18
@@ -199,4 +199,4 @@ if __name__ == "__main__":
     check_inputs()
     master = build_master()
     build_vertical(master)
-    print("\nDone. See ./output/ for the two final files.")
+    print("\nDone. See ./animations/ for the two final files.")
